@@ -1,0 +1,217 @@
+
+/* BASIC STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf7;
+    color: #333;
+}
+
+
+/* HEADER AND NAVIGATION */
+
+header {
+    background-color: #5c303b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 40px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin: 10px;
+    font-style: italic;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f5c6a5;
+}
+
+
+/* HOME PAGE */
+
+.welcome {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #f3ded7;
+}
+
+.welcome h2 {
+    font-size: 35px;
+    color: #5c303b;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.shop-btn {
+    background-color: #5c303b;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.shop-btn:hover {
+    background-color: #a45d6d;
+}
+
+
+/* CLOTHING COLLECTION PAGES */
+
+.collection {
+    padding: 60px 30px;
+    text-align: center;
+    min-height: 450px;
+}
+
+.collection h2 {
+    font-size: 30px;
+    color: #5c303b;
+    margin-bottom: 12px;
+}
+
+.collection p {
+    margin-bottom: 25px;
+}
+
+.clothes {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.item {
+    width: 250px;
+    background-color: white;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px #ddd;
+    transition: 0.3s;
+}
+
+.item img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 5px;
+    transition: 0.4s;
+}
+
+.item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 15px #bbb;
+}
+
+.item img:hover {
+    transform: scale(1.04);
+}
+
+.item h3 {
+    margin-top: 12px;
+    color: #5c303b;
+}
+
+.item p {
+    margin-top: 8px;
+    color: #777;
+}
+
+
+/* CONTACT PAGE */
+
+.contact {
+    background-color: #f3ded7;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.contact h2 {
+    font-size: 30px;
+    color: #5c303b;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+form {
+    max-width: 400px;
+    margin: 25px auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 100px;
+}
+
+button {
+    background-color: #5c303b;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #a45d6d;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #5c303b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+
+/* SMOOTH SCROLLING */
+
+html {
+    scroll-behavior: smooth;
+}
